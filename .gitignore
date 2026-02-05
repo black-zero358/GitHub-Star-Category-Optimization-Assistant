@@ -6,3 +6,9 @@ __pycache__
 *.log
 *.pyc
 github交互脚本
+
+/backup
+/temp
+/output
+github_api.md
+Prompt.md
